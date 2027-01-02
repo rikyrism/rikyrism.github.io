@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found, Riky</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#fafafa" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=face2" />
+    <script>
+      // before first paint: light, unless another theme was chosen here before
+      try {
+        document.documentElement.dataset.theme = ['dark', 'web'].find((t) => t === localStorage.getItem('theme')) || 'light'
+      } catch {}
+    </script>
+    <link rel="stylesheet" crossorigin href="/assets/notFound-Cctyagqf.css">
+  </head>
+  <body>
+    <main>
+      <h1>This branch was never merged.</h1>
+      <p>The page you followed has moved or no longer exists.</p>
+      <nav aria-label="Where to go">
+        <a class="btn btn--solid" href="/">Go to my portfolio</a>
+        <a class="btn" href="/#daily">Side projects</a>
+      </nav>
+    </main>
+    <!-- main runs on; the live branch leaves it and stops at an open commit -->
+    <svg viewBox="0 0 400 640" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <path class="main" d="M110 -900V1000" />
+      <path class="live" pathLength="1" d="M110 -900V170C110 270 280 250 280 350V506" />
+      <circle class="dot" cx="110" cy="90" r="7" />
+      <circle class="end" cx="280" cy="516" r="9" />
+    </svg>
+  </body>
+</html>
